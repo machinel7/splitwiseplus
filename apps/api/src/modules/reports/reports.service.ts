@@ -1,5 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import * as PDFDocument from 'pdfkit';
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const PDFDocument = require('pdfkit') as typeof import('pdfkit');
 import { PrismaService } from '../../prisma/prisma.service';
 import { GroupsService } from '../groups/groups.service';
 import { DebtsService } from '../debts/debts.service';
